@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:food_app/components/app_button.dart';
-import 'package:food_app/screens/login_screen.dart';
-import 'package:food_app/screens/sign_up_screen.dart';
+import 'package:food_app/routes/app_routes.dart';
 import 'package:food_app/theme/app_colors.dart';
 
 class LaunchScreen extends StatefulWidget {
@@ -57,12 +56,7 @@ class _LaunchScreenState extends State<LaunchScreen> {
               label: 'Log In',
               labelColor: AppColors.orangeBase,
               onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => const LoginScreen(isFromRoot: true),
-                  ),
-                );
+                Navigator.pushNamed(context, AppRoutes.login, arguments: true);
               },
             ),
 
@@ -73,12 +67,7 @@ class _LaunchScreenState extends State<LaunchScreen> {
               label: 'Sign Up',
               labelColor: AppColors.orangeBase,
               onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => const SignUpScreen(isFromRoot: true),
-                  ),
-                );
+                Navigator.pushNamed(context, AppRoutes.signUp, arguments: true);
               },
             ),
           ],

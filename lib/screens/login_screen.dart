@@ -4,7 +4,7 @@ import 'package:food_app/bloc/auth_bloc.dart';
 import 'package:food_app/components/app_button.dart';
 import 'package:food_app/components/app_text_field.dart';
 import 'package:food_app/components/app_layout.dart';
-import 'package:food_app/screens/sign_up_screen.dart';
+import 'package:food_app/routes/app_routes.dart';
 import 'package:food_app/theme/app_colors.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -189,21 +189,14 @@ class _LoginScreenState extends State<LoginScreen> {
                     GestureDetector(
                       onTap: () {
                         if (widget.isFromRoot) {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                              builder: (context) => const SignUpScreen(),
-                            ),
-                          );
+                          Navigator.pushNamed(context, AppRoutes.signUp);
                         } else {
                           Navigator.pop(context);
                           Navigator.pop(context);
-                          Navigator.push(
+                          Navigator.pushNamed(
                             context,
-                            MaterialPageRoute(
-                              builder: (context) =>
-                                  const SignUpScreen(isFromRoot: true),
-                            ),
+                            AppRoutes.signUp,
+                            arguments: true,
                           );
                         }
                       },

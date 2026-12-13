@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:food_app/bloc/food_bloc.dart';
+import 'package:food_app/routes/app_routes.dart';
 import 'package:food_app/screens/home_screen_controller.dart';
 import 'package:food_app/screens/launch_screen.dart';
 import 'package:food_app/theme/app_color_scheme.dart';
@@ -27,6 +28,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(colorScheme: AppColorScheme.light),
+      onGenerateRoute: AppRoutes.onGenerateRoute,
       home: const MyHomePage(title: 'Flutter Demo Home Page'),
     );
   }

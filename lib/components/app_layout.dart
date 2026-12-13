@@ -4,7 +4,13 @@ import 'package:food_app/theme/app_colors.dart';
 class AppLayout extends StatelessWidget {
   final Widget header;
   final Widget content;
-  const AppLayout({super.key, required this.header, required this.content});
+  final double headerHeight;
+  const AppLayout({
+    super.key,
+    required this.header,
+    required this.content,
+    this.headerHeight = 129,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -15,10 +21,12 @@ class AppLayout extends StatelessWidget {
         child: Column(
           children: [
             SafeArea(
+              bottom: false,
               child: Container(
                 width: double.infinity,
-                height: 129,
+                height: headerHeight,
                 padding: EdgeInsets.symmetric(horizontal: 36),
+                // color: AppColors.black2,
 
                 child: header,
               ),
