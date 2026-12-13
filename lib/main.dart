@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:food_app/bloc/food_bloc.dart';
 import 'package:food_app/screens/home_screen_controller.dart';
 import 'package:food_app/screens/launch_screen.dart';
 import 'package:food_app/theme/app_color_scheme.dart';
@@ -9,7 +10,10 @@ import 'bloc/auth_bloc.dart';
 void main() {
   runApp(
     MultiBlocProvider(
-      providers: [BlocProvider<AuthBloc>(create: (_) => AuthBloc())],
+      providers: [
+        BlocProvider<AuthBloc>(create: (_) => AuthBloc()),
+        BlocProvider<FoodBloc>(create: (_) => FoodBloc()),
+      ],
       child: const MyApp(),
     ),
   );

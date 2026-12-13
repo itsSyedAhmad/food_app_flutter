@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:food_app/bloc/food_bloc.dart';
 import 'package:food_app/enums/food_category.dart';
 import 'package:food_app/enums/main_tab.dart';
 import 'package:food_app/theme/app_colors.dart';
@@ -17,21 +19,19 @@ class HomeScreenController extends StatefulWidget {
 
 class _HomeScreenControllerState extends State<HomeScreenController> {
   MainTab _selectedPage = MainTab.home;
-  FoodCategory _selectedCategory = FoodCategory.none;
+
   final List<GlobalKey<NavigatorState>> _navigatorKeys = List.generate(
     MainTab.values.length,
     (_) => GlobalKey<NavigatorState>(),
   );
 
   void onChangeCategory({required FoodCategory category}) {
+    context.read<FoodBloc>().add(SetFoodCategory(selectedCategory: category));
     setState(() {
-      _selectedCategory = category;
       _selectedPage = MainTab.menu;
     });
     _navigatorKeys[MainTab.menu.index].currentState?.pushReplacement(
-      MaterialPageRoute<void>(
-        builder: (_) => MenuTabScreen(selectedCategory: category),
-      ),
+      MaterialPageRoute<void>(builder: (_) => MenuTabScreen()),
     );
   }
 
@@ -41,7 +41,7 @@ class _HomeScreenControllerState extends State<HomeScreenController> {
         onChangeCategory(category: category);
       },
     ),
-    MenuTabScreen(selectedCategory: _selectedCategory),
+    MenuTabScreen(),
     FavoritesTabScreen(),
     OrdersTabScreen(),
     HelpTabScreen(),
@@ -55,6 +55,12 @@ class _HomeScreenControllerState extends State<HomeScreenController> {
         builder: (_) => _screens[index],
       ),
     );
+  }
+
+  @override
+  void initState() {
+    context.read<FoodBloc>().add(GetFoods());
+    super.initState();
   }
 
   @override
@@ -75,7 +81,9 @@ class _HomeScreenControllerState extends State<HomeScreenController> {
               currentIndex: _selectedPage.pageIndex - 1,
               onTap: (index) => setState(() {
                 _selectedPage = MainTabIndex.fromPageIndex(index + 1);
-                _selectedCategory = FoodCategory.none;
+                context.read<FoodBloc>().add(
+                  SetFoodCategory(selectedCategory: FoodCategory.none),
+                );
               }),
               type: BottomNavigationBarType.fixed,
               selectedItemColor: AppColors.whiteBase,

@@ -132,7 +132,12 @@ class _SignUpScreenState extends State<SignUpScreen> {
             ),
             content: SingleChildScrollView(
               keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
-              padding: const EdgeInsets.only(top: 30, bottom: 20),
+              padding: const EdgeInsets.only(
+                top: 30,
+                bottom: 20,
+                left: 35,
+                right: 35,
+              ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [

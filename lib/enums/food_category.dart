@@ -1,4 +1,18 @@
-enum FoodCategory { none, snacks, meal, vegan, dessert, drinks }
+enum FoodCategory {
+  none,
+  snacks,
+  meal,
+  vegan,
+  dessert,
+  drinks;
+
+  static FoodCategory? fromJson(String value) {
+    for (final category in values) {
+      if (category.label == value) return category;
+    }
+    return null;
+  }
+}
 
 extension FoodCategoryDetails on FoodCategory {
   /// `none` maps to -1; visible categories map to the zero-based UI indices.

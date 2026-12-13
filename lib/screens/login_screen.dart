@@ -112,122 +112,126 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ],
             ),
-            content: SingleChildScrollView(
-              //   padding: EdgeInsets.only(
-              //     bottom: MediaQuery.viewInsetsOf(context).bottom + 24,
-              //   ),
-              keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  SizedBox(height: 34),
-                  Text(
-                    "Welcome",
-                    style: TextStyle(
-                      color: AppColors.font,
-                      fontSize: 24,
-                      fontWeight: FontWeight.w600,
+            content: Padding(
+              padding: EdgeInsetsGeometry.symmetric(horizontal: 35),
+              child: SingleChildScrollView(
+                //   padding: EdgeInsets.only(
+                //     bottom: MediaQuery.viewInsetsOf(context).bottom + 24,
+                //   ),
+                keyboardDismissBehavior:
+                    ScrollViewKeyboardDismissBehavior.onDrag,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SizedBox(height: 34),
+                    Text(
+                      "Welcome",
+                      style: TextStyle(
+                        color: AppColors.font,
+                        fontSize: 24,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
-                  ),
-                  SizedBox(height: 19),
-                  Text(
-                    "Sign in to discover delicious meals, track your orders, and enjoy quick delivery. ",
-                    style: TextStyle(
-                      color: AppColors.black2,
-                      fontSize: 14,
-                      fontWeight: FontWeight.w300,
+                    SizedBox(height: 19),
+                    Text(
+                      "Sign in to discover delicious meals, track your orders, and enjoy quick delivery. ",
+                      style: TextStyle(
+                        color: AppColors.black2,
+                        fontSize: 14,
+                        fontWeight: FontWeight.w300,
+                      ),
                     ),
-                  ),
-                  SizedBox(height: 46),
-                  AppTextField(
-                    key: _emailFieldKey,
-                    label: 'Email or Mobile Number',
-                    hintText: 'example@example.com',
-                    controller: _emailController,
-                    keyboardType: TextInputType.emailAddress,
-                    textInputAction: TextInputAction.next,
-                    focusNode: _emailFocusNode,
-                  ),
-
-                  SizedBox(height: 22),
-                  AppTextField(
-                    key: _passwordFieldKey,
-                    label: 'Password',
-                    hintText: 'Password',
-                    controller: _passwordController,
-                    textInputAction: TextInputAction.done,
-                    obscureText: true,
-                    focusNode: _passwordFocusNode,
-                  ),
-
-                  //   SizedBox(height: MediaQuery.viewInsetsOf(context).bottom),
-                  SizedBox(height: 43),
-
-                  Align(
-                    alignment: Alignment.center,
-                    child: AppButton(
-                      backgroundColor: AppColors.orangeBase,
-                      label: 'Log In',
-                      labelColor: AppColors.whiteBase,
-
-                      onTap: () {
-                        context.read<AuthBloc>().add(
-                          SignInEvent(
-                            email: _emailController.text,
-                            password: _passwordController.text,
-                          ),
-                        );
-                      },
+                    SizedBox(height: 46),
+                    AppTextField(
+                      key: _emailFieldKey,
+                      label: 'Email or Mobile Number',
+                      hintText: 'example@example.com',
+                      controller: _emailController,
+                      keyboardType: TextInputType.emailAddress,
+                      textInputAction: TextInputAction.next,
+                      focusNode: _emailFocusNode,
                     ),
-                  ),
 
-                  SizedBox(height: 10),
+                    SizedBox(height: 22),
+                    AppTextField(
+                      key: _passwordFieldKey,
+                      label: 'Password',
+                      hintText: 'Password',
+                      controller: _passwordController,
+                      textInputAction: TextInputAction.done,
+                      obscureText: true,
+                      focusNode: _passwordFocusNode,
+                    ),
 
-                  GestureDetector(
-                    onTap: () {
-                      if (widget.isFromRoot) {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) => const SignUpScreen(),
-                          ),
-                        );
-                      } else {
-                        Navigator.pop(context);
-                        Navigator.pop(context);
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) =>
-                                const SignUpScreen(isFromRoot: true),
-                          ),
-                        );
-                      }
-                    },
-                    child: Align(
+                    //   SizedBox(height: MediaQuery.viewInsetsOf(context).bottom),
+                    SizedBox(height: 43),
+
+                    Align(
                       alignment: Alignment.center,
-                      child: RichText(
-                        text: TextSpan(
-                          text: "Don't have an account? ",
-                          style: const TextStyle(
-                            color: AppColors.black2,
-                            fontSize: 14,
-                          ),
-                          children: [
-                            TextSpan(
-                              text: "Sign Up",
-                              style: const TextStyle(
-                                color: AppColors.orangeBase,
-                                fontWeight: FontWeight.bold,
-                              ),
+                      child: AppButton(
+                        backgroundColor: AppColors.orangeBase,
+                        label: 'Log In',
+                        labelColor: AppColors.whiteBase,
+
+                        onTap: () {
+                          context.read<AuthBloc>().add(
+                            SignInEvent(
+                              email: _emailController.text,
+                              password: _passwordController.text,
                             ),
-                          ],
+                          );
+                        },
+                      ),
+                    ),
+
+                    SizedBox(height: 10),
+
+                    GestureDetector(
+                      onTap: () {
+                        if (widget.isFromRoot) {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const SignUpScreen(),
+                            ),
+                          );
+                        } else {
+                          Navigator.pop(context);
+                          Navigator.pop(context);
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) =>
+                                  const SignUpScreen(isFromRoot: true),
+                            ),
+                          );
+                        }
+                      },
+                      child: Align(
+                        alignment: Alignment.center,
+                        child: RichText(
+                          text: TextSpan(
+                            text: "Don't have an account? ",
+                            style: const TextStyle(
+                              color: AppColors.black2,
+                              fontSize: 14,
+                            ),
+                            children: [
+                              TextSpan(
+                                text: "Sign Up",
+                                style: const TextStyle(
+                                  color: AppColors.orangeBase,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ),
-                  ),
-                  const SizedBox(height: 10),
-                ],
+                    const SizedBox(height: 10),
+                  ],
+                ),
               ),
             ),
           ),

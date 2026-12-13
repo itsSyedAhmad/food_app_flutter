@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Bruschetta",
+    "description": "Toasted rustic bread topped with ripe tomatoes, fresh basil, garlic, and extra virgin olive oil.",
+    "imageUrl": "Snacks_Bruschetta.png",
+    "category": "Snacks",
+    "subcategory": "Bruschetta",
+    "price": 8.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 2,
+    "name": "Spring Rolls",
+    "description": "Crisp golden rolls filled with seasoned vegetables and served with a tangy dipping sauce.",
+    "imageUrl": "Snacks_Spring_Rolls.png",
+    "category": "Snacks",
+    "subcategory": "Spring Rolls",
+    "price": 7.25,
+    "currentDiscount": 0
+  },
+  {
+    "id": 3,
+    "name": "Crepes",
+    "description": "Delicate savory crepes filled with tender mushrooms and spinach.",
+    "imageUrl": "Snacks_Crepes.png",
+    "category": "Snacks",
+    "subcategory": "Crepes",
+    "price": 9.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 4,
+    "name": "Wings",
+    "description": "Juicy chicken wings coated in a smoky house barbecue glaze.",
+    "imageUrl": "Snacks_Wings.png",
+    "category": "Snacks",
+    "subcategory": "Wings",
+    "price": 11.0,
+    "currentDiscount": 15
+  },
+  {
+    "id": 5,
+    "name": "Skewers",
+    "description": "Char-grilled chicken and seasonal vegetables finished with herbs.",
+    "imageUrl": "Snacks_Skewers.png",
+    "category": "Snacks",
+    "subcategory": "Skewers",
+    "price": 10.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 6,
+    "name": "Salmon",
+    "description": "Seared salmon bites with lemon butter and crisp seasonal greens.",
+    "imageUrl": "Snacks_Salmon.png",
+    "category": "Snacks",
+    "subcategory": "Salmon",
+    "price": 13.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 7,
+    "name": "Mexican",
+    "description": "Crunchy tortilla chips layered with beans, salsa, guacamole, and melted cheese.",
+    "imageUrl": "Snacks_Mexican.png",
+    "category": "Snacks",
+    "subcategory": "Mexican",
+    "price": 9.75,
+    "currentDiscount": 5
+  },
+  {
+    "id": 8,
+    "name": "Baked Potato",
+    "description": "Oven-baked potato with a fluffy center, sour cream, butter, and fresh chives.",
+    "imageUrl": "Snacks_Baked_Potato.png",
+    "category": "Snacks",
+    "subcategory": "Baked Potato",
+    "price": 7.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 9,
+    "name": "Appetizer",
+    "description": "A Mediterranean selection of marinated vegetables, olives, and toasted crostini.",
+    "imageUrl": "Snacks_Appetizer.png",
+    "category": "Snacks",
+    "subcategory": "Appetizer",
+    "price": 12.0,
+    "currentDiscount": 10
+  },
+  {
+    "id": 10,
+    "name": "Sushi",
+    "description": "A chef's selection of fresh nigiri and maki served with ginger and wasabi.",
+    "imageUrl": "Meals_Sushi.png",
+    "category": "Meal",
+    "subcategory": "Sushi",
+    "price": 18.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 11,
+    "name": "Pizza",
+    "description": "Neapolitan-style pizza with tomato, creamy mozzarella, and fragrant basil.",
+    "imageUrl": "Meals_Pizza.png",
+    "category": "Meal",
+    "subcategory": "Pizza",
+    "price": 16.0,
+    "currentDiscount": 0
+  },
+  {
+    "id": 12,
+    "name": "Chicken",
+    "description": "Roasted chicken with golden skin, seasonal vegetables, and savory pan jus.",
+    "imageUrl": "Meals_Chicken.png",
+    "category": "Meal",
+    "subcategory": "Chicken",
+    "price": 19.5,
+    "currentDiscount": 15
+  },
+  {
+    "id": 13,
+    "name": "Curry",
+    "description": "Slow-simmered butter chicken curry with warming spices and fresh herbs.",
+    "imageUrl": "Meals_Curry.png",
+    "category": "Meal",
+    "subcategory": "Curry",
+    "price": 17.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 14,
+    "name": "Burger",
+    "description": "A grilled beef burger with melted cheese, crisp lettuce, tomato, and house sauce.",
+    "imageUrl": "Meals_Burger.png",
+    "category": "Meal",
+    "subcategory": "Burger",
+    "price": 15.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 15,
+    "name": "Cheese",
+    "description": "A curated board of aged cheeses served with grapes, toasted nuts, and honey.",
+    "imageUrl": "Meals_Cheese.png",
+    "category": "Meal",
+    "subcategory": "Cheese",
+    "price": 16.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 16,
+    "name": "Fresh Prawn",
+    "description": "Fresh prawns grilled with garlic, herbs, and a squeeze of lemon.",
+    "imageUrl": "Meals_Fresh_Prawn.png",
+    "category": "Meal",
+    "subcategory": "Fresh Prawn",
+    "price": 22.0,
+    "currentDiscount": 10
+  },
+  {
+    "id": 17,
+    "name": "Ceviche",
+    "description": "Citrus-cured white fish with red onion, cilantro, and sweet potato.",
+    "imageUrl": "Meals_Ceviche.png",
+    "category": "Meal",
+    "subcategory": "Ceviche",
+    "price": 18.0,
+    "currentDiscount": 5
+  },
+  {
+    "id": 18,
+    "name": "Pad Thai",
+    "description": "Stir-fried rice noodles with prawns, bean sprouts, roasted peanuts, and lime.",
+    "imageUrl": "Meals_Pad_Thai.png",
+    "category": "Meal",
+    "subcategory": "Pad Thai",
+    "price": 17.0,
+    "currentDiscount": 0
+  },
+  {
+    "id": 19,
+    "name": "Bean Burger",
+    "description": "A hearty black bean patty with avocado, lettuce, tomato, and a toasted bun.",
+    "imageUrl": "Vegan_Bean_Burger.png",
+    "category": "Vegan",
+    "subcategory": "Bean Burger",
+    "price": 14.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 20,
+    "name": "Lasagna",
+    "description": "Layers of roasted vegetables, tomato sauce, and herbs baked until tender.",
+    "imageUrl": "Vegan_Lasagna.png",
+    "category": "Vegan",
+    "subcategory": "Lasagna",
+    "price": 16.0,
+    "currentDiscount": 0
+  },
+  {
+    "id": 21,
+    "name": "Pizza",
+    "description": "Plant-based pizza topped with roasted vegetables, tomato, and fresh basil.",
+    "imageUrl": "Vegan_Pizza.png",
+    "category": "Vegan",
+    "subcategory": "Pizza",
+    "price": 15.0,
+    "currentDiscount": 5
+  },
+  {
+    "id": 22,
+    "name": "Mushroom",
+    "description": "A savory mix of wild mushrooms sautéed with thyme and olive oil.",
+    "imageUrl": "Vegan_Mushroom.png",
+    "category": "Vegan",
+    "subcategory": "Mushroom",
+    "price": 13.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 23,
+    "name": "Risotto",
+    "description": "Creamy plant-based mushroom risotto finished with herbs and olive oil.",
+    "imageUrl": "Vegan_Risotto.png",
+    "category": "Vegan",
+    "subcategory": "Risotto",
+    "price": 17.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 24,
+    "name": "Broccoli",
+    "description": "Charred broccoli with lemon, toasted almonds, and a touch of chili.",
+    "imageUrl": "Vegan_Broccoli.png",
+    "category": "Vegan",
+    "subcategory": "Broccoli",
+    "price": 11.0,
+    "currentDiscount": 0
+  },
+  {
+    "id": 25,
+    "name": "Hummus",
+    "description": "Silky chickpea hummus with olive oil, paprika, and warm pita bread.",
+    "imageUrl": "Vegan_Hummus.png",
+    "category": "Vegan",
+    "subcategory": "Hummus",
+    "price": 10.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 26,
+    "name": "Quinoa",
+    "description": "A nourishing quinoa bowl with roasted vegetables, greens, and tahini.",
+    "imageUrl": "Vegan_Quinoa.png",
+    "category": "Vegan",
+    "subcategory": "Quinoa",
+    "price": 14.0,
+    "currentDiscount": 10
+  },
+  {
+    "id": 27,
+    "name": "Salad",
+    "description": "Fresh seasonal greens with ripe tomatoes and a light house vinaigrette.",
+    "imageUrl": "Vegan_Salad.png",
+    "category": "Vegan",
+    "subcategory": "Salad",
+    "price": 12.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 28,
+    "name": "Crepes",
+    "description": "Sweet folded crepes served with fresh berries, cream, and chocolate.",
+    "imageUrl": "Desserts_Crepes.png",
+    "category": "Dessert",
+    "subcategory": "Crepes",
+    "price": 10.0,
+    "currentDiscount": 10
+  },
+  {
+    "id": 29,
+    "name": "Macarons",
+    "description": "Colorful French almond macarons with delicate, smooth ganache centers.",
+    "imageUrl": "Desserts_Macarons.png",
+    "category": "Dessert",
+    "subcategory": "Macarons",
+    "price": 8.0,
+    "currentDiscount": 0
+  },
+  {
+    "id": 30,
+    "name": "Cupcakes",
+    "description": "Soft vanilla cupcakes topped with silky buttercream and fresh berries.",
+    "imageUrl": "Desserts_Cupcakes.png",
+    "category": "Dessert",
+    "subcategory": "Cupcakes",
+    "price": 7.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 31,
+    "name": "Ice Cream",
+    "description": "Three scoops of artisan ice cream served with a crisp wafer.",
+    "imageUrl": "Desserts_Ice_Cream.png",
+    "category": "Dessert",
+    "subcategory": "Ice Cream",
+    "price": 8.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 32,
+    "name": "Flan",
+    "description": "Silky baked custard topped with a glossy layer of amber caramel.",
+    "imageUrl": "Desserts_Flan.png",
+    "category": "Dessert",
+    "subcategory": "Flan",
+    "price": 7.0,
+    "currentDiscount": 10
+  },
+  {
+    "id": 33,
+    "name": "Cheesecake",
+    "description": "Creamy New York-style cheesecake finished with fresh seasonal berries.",
+    "imageUrl": "Desserts_Cheesecake.png",
+    "category": "Dessert",
+    "subcategory": "Cheesecake",
+    "price": 9.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 34,
+    "name": "Chocolate Dessert",
+    "description": "Rich dark chocolate mousse paired with bright fresh raspberries.",
+    "imageUrl": "Desserts_Chocolate_Dessert.png",
+    "category": "Dessert",
+    "subcategory": "Chocolate Dessert",
+    "price": 10.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 35,
+    "name": "Chocolate Cake",
+    "description": "Moist layers of chocolate cake covered in smooth dark ganache.",
+    "imageUrl": "Desserts_Chocolate_Cake.png",
+    "category": "Dessert",
+    "subcategory": "Chocolate Cake",
+    "price": 9.0,
+    "currentDiscount": 15
+  },
+  {
+    "id": 36,
+    "name": "Brownie",
+    "description": "A warm, fudgy chocolate brownie with a crisp top and soft center.",
+    "imageUrl": "Desserts_Brownie.png",
+    "category": "Dessert",
+    "subcategory": "Brownie",
+    "price": 8.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 37,
+    "name": "Coffee",
+    "description": "Rich espresso topped with velvety steamed milk and delicate latte art.",
+    "imageUrl": "Drinks_Coffee.png",
+    "category": "Drinks",
+    "subcategory": "Coffee",
+    "price": 4.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 38,
+    "name": "Cocktail",
+    "description": "A crisp house cocktail with fresh citrus and a fragrant garnish.",
+    "imageUrl": "Drinks_Cocktail.png",
+    "category": "Drinks",
+    "subcategory": "Cocktail",
+    "price": 12.0,
+    "currentDiscount": 10
+  },
+  {
+    "id": 39,
+    "name": "Juice",
+    "description": "Freshly squeezed orange juice served chilled with bright citrus notes.",
+    "imageUrl": "Drinks_Juice.png",
+    "category": "Drinks",
+    "subcategory": "Juice",
+    "price": 5.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 40,
+    "name": "Milkshake",
+    "description": "A thick chocolate milkshake blended smooth and topped with whipped cream.",
+    "imageUrl": "Drinks_Milkshake.png",
+    "category": "Drinks",
+    "subcategory": "Milkshake",
+    "price": 7.0,
+    "currentDiscount": 5
+  },
+  {
+    "id": 41,
+    "name": "Wine",
+    "description": "A glass of full-bodied red wine with deep berry and spice notes.",
+    "imageUrl": "Drinks_Wine.png",
+    "category": "Drinks",
+    "subcategory": "Wine",
+    "price": 13.5,
+    "currentDiscount": 0
+  },
+  {
+    "id": 42,
+    "name": "Pina Colada",
+    "description": "A creamy tropical blend of pineapple and coconut served over ice.",
+    "imageUrl": "Drinks_Pina_Colada.png",
+    "category": "Drinks",
+    "subcategory": "Pina Colada",
+    "price": 11.5,
+    "currentDiscount": 10
+  },
+  {
+    "id": 43,
+    "name": "Mojito",
+    "description": "A refreshing mix of mint, lime, soda, and crushed ice.",
+    "imageUrl": "Drinks_Mojito.png",
+    "category": "Drinks",
+    "subcategory": "Mojito",
+    "price": 10.5,
+    "currentDiscount": 5
+  },
+  {
+    "id": 44,
+    "name": "Craft Beer",
+    "description": "A locally inspired amber craft beer with a smooth, malty finish.",
+    "imageUrl": "Drinks_Craft_Beer.png",
+    "category": "Drinks",
+    "subcategory": "Craft Beer",
+    "price": 8.0,
+    "currentDiscount": 0
+  },
+  {
+    "id": 45,
+    "name": "Ice Tea",
+    "description": "Chilled brewed tea served over ice with lemon and fresh mint.",
+    "imageUrl": "Drinks_Ice_Tea.png",
+    "category": "Drinks",
+    "subcategory": "Ice Tea",
+    "price": 5.0,
+    "currentDiscount": 5
+  }
+]
